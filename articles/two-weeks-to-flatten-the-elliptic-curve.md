@@ -33,8 +33,6 @@ Bitcoin was hardened: the thing that gets attacked first is also the thing that 
 
 ## The moat problem
 
-Why the panic, and why now?
-
 The closed "AI" cartel has a structural problem: no moat. Training a frontier model costs a fortune, but distilling it and running inference on the result is cheaper. The little guy can harvest the energy and capital the giants burned in training, and use it to disintermediate specialists and big corporations (a trivial example: before, you needed Google to give you a cooperative workspace with great UX, while now you can vibe code your own, on your own computer, with a handful of tokens, and it works well enough). You can try to stop that by censoring prompts and adding guardrails, but Chinese open models make it very hard, and [Ergo](https://x.com/JeffBezos/status/2127828099622695164), the 1.1 trillion parameter open model Amazon casually dropped on December 1, is just the last, surprising move in that field.
 
 Nvidia, by the way, doesn't need a regulatory moat that desperately, since it sells "the shovels": everybody, including people running open models, will need GPUs. That makes Nvidia the most powerful ally of the open camp, which brings us to the strange case of Jensen Huang. On November 12 he was forced to resign as Nvidia's CEO due to a private family scandal. Eleven days later the board unanimously reinstated him. I obviously think it was a setup, part of the same Open vs Closed war. It failed, and we in the Open camp won this round.

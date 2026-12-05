@@ -1993,6 +1993,19 @@
   "end": null
  },
  {
+  "date": "2019-07-16",
+  "title": "Quantum Computing and Bitcoin",
+  "event": "Paralelná Polis Bratislava",
+  "format": "lecture",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=U3Y5Cab1nlA"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
   "date": "2019-07-13",
   "title": "This week in Bitcoin- 7-12-2019- Giacomo Zucco talks Trump, No worries Lightning Network, Libra",
   "event": "BitcoinMeister- Bitcoin, Cryptocurrency, Altcoins",

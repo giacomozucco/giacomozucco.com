@@ -206,6 +206,72 @@
   "end": null
  },
  {
+  "date": "2026-01",
+  "title": "The Bitcoin Core Debate: Where to Go from Here? (moderator; Luke Dashjr, Bitcoin Mechanic, Tone Vays, Jonathan Bier)",
+  "event": "Plan B Forum El Salvador 2026",
+  "format": "panel",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=RP8m2rptIs0",
+   "https://www.youtube.com/watch?v=eO5_xYBXiVk"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2026-01",
+  "title": "From Capital to Community: How Bitcoin Investments create thriving Innovation Hubs",
+  "event": "Plan B Forum El Salvador 2026",
+  "format": "panel",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=XvdcFDrY1CI"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2026-01",
+  "title": "Is Bitcoin's Timechain Security at Risk? The Security Budget Debate (with Peter Todd)",
+  "event": "Plan B Forum El Salvador 2026",
+  "format": "debate",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=SyGaOkiRxoo"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2026-01",
+  "title": "Monarchy vs Anarchy (with Saifedean Ammous)",
+  "event": "Plan B Forum El Salvador 2026",
+  "format": "debate",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=EN7aX0rIqcE"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2026-01",
+  "title": "Why Using Bitcoin Matters: Real World Use Cases",
+  "event": "Plan B Forum El Salvador 2026",
+  "format": "panel",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=W9DtEj9tg1c"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
   "date": "2025-12-06",
   "title": "Bitcoin Country Or State Capture? Bukele Finally Exposed The Real Tension | Zucco, Svanholm, Jethro",
   "event": "Bitcoiners - Live From Bitcoin Beach",
@@ -288,6 +354,32 @@
   "end": null
  },
  {
+  "date": "2025-10",
+  "title": "Core ucciderà Bitcoin",
+  "event": "Lugano Plan B",
+  "format": "talk",
+  "media": "video",
+  "language": "it",
+  "links": [
+   "https://www.youtube.com/watch?v=VSN6wmGVQhc"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2025-10",
+  "title": "Guybrush VS Giacomo Zucco",
+  "event": "Lugano Plan B",
+  "format": "debate",
+  "media": "video",
+  "language": "it",
+  "links": [
+   "https://www.youtube.com/watch?v=fET_0dM1lIk"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
   "date": "2025-09-03",
   "title": "Spam su #Bitcoin e OP_RETURN: Giacomo Zucco e Max Musumeci",
   "event": "Massimo (Max) Musumeci",
@@ -309,6 +401,19 @@
   "language": "en",
   "links": [
    "https://www.youtube.com/watch?v=SlSDFnf77w4"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2025-08",
+  "title": "RGB live on mainnet",
+  "event": "Baltic Honeybadger 2025, Riga (9-10 Aug 2025)",
+  "format": "interview",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=H-9IQ1kuKi8"
   ],
   "start": null,
   "end": null
@@ -418,6 +523,32 @@
   "language": "it",
   "links": [
    "https://www.youtube.com/watch?v=CllP8B0TYoA"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2025-03",
+  "title": "CBDCs: A bridge to bitcoin or the road to serfdom?",
+  "event": "Adopting Bitcoin",
+  "format": "panel",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=rAEQng4Nmpg"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2025-03",
+  "title": "Liberty & Bitcoin: Exploring Self Ownership, Freedom, and Decentralization",
+  "event": "Lugano Plan B",
+  "format": "talk",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=N339JrbZ6s0"
   ],
   "start": null,
   "end": null
@@ -736,6 +867,19 @@
   "end": "00:05:32"
  },
  {
+  "date": "2023-11-28",
+  "title": "Is Bitcoin on a Path to Centralization?",
+  "event": "The Future of Bitcoin Mining (OCEAN launch), Bitcoin Magazine livestream",
+  "format": "talk",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=_PH5sKrkzZY"
+  ],
+  "start": "00:32:03",
+  "end": "00:53:50"
+ },
+ {
   "date": "2023-11-15",
   "title": "Do we still need credit on a bitcoin standard? - AB23 Day 2 - Bitfinex Stage",
   "event": "Adopting Bitcoin 2023 - Bitfinex Stage",
@@ -848,6 +992,32 @@
   "language": "en",
   "links": [
    "https://www.youtube.com/watch?v=gBEZ2tDBph4"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2023-10",
+  "title": "DriveChains (with Paul Sztorc)",
+  "event": "Bitcoin Amsterdam 2023",
+  "format": "debate",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=6nXuxHnGGG4"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2023-10",
+  "title": "Not An Ordinals Debate",
+  "event": "Bitcoin Amsterdam 2023",
+  "format": "debate",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=vw_2MshW_Vk"
   ],
   "start": null,
   "end": null
@@ -974,6 +1144,19 @@
   "end": "00:06:08"
  },
  {
+  "date": "2023-07",
+  "title": "Bits VS Sats (with Adam Back)",
+  "event": "Lugano Plan B",
+  "format": "debate",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=gzBBtfvUj-Q"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
   "date": "2023-06-11",
   "title": "I problemi di una società nel Bitcoin Standard - Giacomo Zucco",
   "event": "Marco Costanza",
@@ -1034,6 +1217,19 @@
   "language": "en",
   "links": [
    "https://www.youtube.com/watch?v=yVKdcDLDVJw"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2023-06",
+  "title": "Masterclass su Lightning Network",
+  "event": "Blockchain Week Rome 2023 (BWR23)",
+  "format": "lecture",
+  "media": "video",
+  "language": "it",
+  "links": [
+   "https://www.youtube.com/watch?v=XBrQ4veNyOI"
   ],
   "start": null,
   "end": null
@@ -1151,6 +1347,19 @@
   "language": "en",
   "links": [
    "https://www.youtube.com/watch?v=oQ7GgCcUW_M"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2022-10",
+  "title": "Debunking blockchain & crypto hype",
+  "event": "Lugano Plan B Forum 2022 (28-29 Oct 2022)",
+  "format": "talk",
+  "media": "video",
+  "language": "it",
+  "links": [
+   "https://www.youtube.com/watch?v=aOdZG44sD8E"
   ],
   "start": null,
   "end": null
@@ -1786,6 +1995,19 @@
   "end": null
  },
  {
+  "date": "2020-01",
+  "title": "Unconfiscatable Bitcoin Conference, part 12",
+  "event": "Unconfiscatable 2020 (World Crypto Network recording)",
+  "format": "talk",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=u5tOwylBgiI"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
   "date": "2019-12-28",
   "title": "#TCConf19 - Giacomo Zucco - The Bitcoin Trilemma",
   "event": "Transylvania Crypto Conference 2019 (#TCConf19)",
@@ -2405,6 +2627,19 @@
   ]
  },
  {
+  "date": "2017-11-25",
+  "title": "Baltic Honeybadger 2017: talk and panel",
+  "event": "Baltic Honeybadger 2017, Riga (25-26 Nov 2017)",
+  "format": "talk",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=So6g2yq_978"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
   "date": "2017-10",
   "title": "Giacomo Zucco - BITCOIN: POLITICAL ATTACK VECTORS AND COMMON MISCONCEPTIONS | HCPP17",
   "event": "HCPP17 - Hackers Congress Paralelni Polis, Praga",
@@ -2413,6 +2648,19 @@
   "language": "en",
   "links": [
    "https://www.youtube.com/watch?v=jgwW7XZCKPU"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
+  "date": "2017-09-09",
+  "title": "Bitcoin and Banks",
+  "event": "Breaking Bitcoin 2017, Paris",
+  "format": "talk",
+  "media": "video",
+  "language": "en",
+  "links": [
+   "https://www.youtube.com/watch?v=R2Ohxdwtp80"
   ],
   "start": null,
   "end": null

@@ -8,7 +8,7 @@
   "youtube": "https://www.youtube.com/channel/UCYAZrTL0h0EaGahEPn6qxAg",
   "orgs": [
     { "name": "Plan ₿ Foundation", "url": "https://planb.lugano.ch/" },
-    { "name": "Plan B Network SA", "url": "https://planb.network/" },
+    { "name": "Plan ₿ Network SA", "url": "https://planb.network/" },
     { "name": "OCEAN", "url": "https://ocean.xyz/" },
     { "name": "Bull Bitcoin Switzerland", "url": "https://www.bullbitcoin.com/", "todo": "No Swiss-specific site found; links to the global Bull Bitcoin site" },
     { "name": "Breez", "url": "https://breez.technology/" },
@@ -24,6 +24,9 @@
     { "name": "RGB Protocol Association", "url": "https://rgbprotocol.org/" },
     { "name": "LNP/BP Association", "url": "https://www.lnp-bp.org/" },
     { "name": "Courage International", "url": "https://courageinternational.org/" },
+    { "name": "National Taipei University of Technology", "url": "https://www.ntut.edu.tw/" },
+    { "name": "Politecnico di Torino", "url": "https://www.polito.it/" },
+    { "name": "Cubo+", "url": "https://cuboplus.academy/" },
     { "name": "the Government of El Salvador", "url": "https://rree.gob.sv/gobierno-de-el-salvador-inaugura-consulado-honorario-en-la-ciudad-de-lugano-suiza/" }
   ]
 }

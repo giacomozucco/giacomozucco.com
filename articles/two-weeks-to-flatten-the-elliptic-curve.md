@@ -106,3 +106,7 @@ Earlier this year StarkWare researcher Avihu Levy published [QSB](https://github
 And for the day after a real emergency, if it ever comes, Jaromil [showed](https://x.com/jaromil/status/2128655339125875147) how coins whose public key was never revealed could be claimed on a post-quantum fork without revealing it even then. His QuietProof, presented at the last Plan ₿ Forum, turns a BIP322 signature into a zero-knowledge proof of ownership: the new chain credits your "post-quantum" address, and the old key stays with you. This doesn't work for taproot outputs, whose key is already in the address: in this case you would have to move back to P2WSH and use this after the Quantum Apocalypse.
 
 So if you are afraid, you can move your coins to different kinds of "post-quantum" outputs today, on Bitcoin as it is, no fork needed. Personally, I'll keep enjoying my unmasked taproot.
+
+![Two-panel cartoon. "A crypto nerd's imagination": "His coins are locked. Let's build a million-dollar cluster to crack the key." "No good! It's secp256k1!" "Blast! Our evil plan is foiled!" "What actually happened": "His coins are locked. Vaguepost we've broken elliptic curve cryptography so he'll sell them to us at an 80% discount." "Got it."](/img/articles/mononaut-vaguepost-wrench.jpg)
+
+*Cartoon by [mononaut](https://x.com/mononautical/status/2129802106072924264), after xkcd's ["Security"](https://xkcd.com/538/).*

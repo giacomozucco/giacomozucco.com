@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "Zucco su Bitcoin e la minaccia Quantum",
+  "event": "Wildcarder",
+  "format": "interview",
+  "media": "video",
+  "language": "it",
+  "links": [
+   "https://www.youtube.com/watch?v=cED31mrR5do",
+   "https://x.com/thewildcarder/status/2130239164289614057"
+  ],
+  "start": null,
+  "end": null
+ },
+ {
   "date": "2026-12-03",
   "title": "The End Game of Bitcoin: Parker Lewis, Giacomo Zucco, Knut Svanholm",
   "event": "Bitcoin Country Podcast x Bitcoin Infinity Show, recorded at Bitcoin Histórico 2026, National Palace of El Salvador",

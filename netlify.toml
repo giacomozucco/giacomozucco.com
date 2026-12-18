@@ -48,3 +48,12 @@
     Cross-Origin-Resource-Policy = "same-origin"
     Strict-Transport-Security = "max-age=63072000; includeSubDomains; preload"
     X-DNS-Prefetch-Control = "off"
+
+# Matrix: @...:giacomozucco.com is served by the homeserver on gz-vm (Tailscale
+# Funnel). Clients and other servers read these two files to find it.
+[[headers]]
+  for = "/.well-known/matrix/*"
+  [headers.values]
+    Content-Type = "application/json"
+    Access-Control-Allow-Origin = "*"
+    Cross-Origin-Resource-Policy = "cross-origin"

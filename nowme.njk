@@ -1,0 +1,20 @@
+---
+layout: base.njk
+title: NowMe
+description: NowMe, my Matrix client for Android. Download the APK.
+permalink: /nowme/
+---
+<h1><span class="dim">&gt;</span> nowme</h1>
+<p class="lead">NowMe is the Matrix client I use every day: a fork of SchildiChat Next, with UnifiedPush notifications that never touch Google, and global search across all rooms.</p>
+
+<p><a href="https://github.com/giacomozucco/nowme-client/releases/download/{{ nowme.tag }}/{{ nowme.file }}"><strong>Download {{ nowme.file }}</strong></a> <span class="dim">(Android, arm64, {{ nowme.size }})</span></p>
+
+<dl class="contacts">
+  <dt>version</dt><dd><code>{{ nowme.version }}</code></dd>
+  <dt>sha256</dt><dd><code class="break">{{ nowme.sha256 }}</code></dd>
+  <dt>signing key</dt><dd><code class="break">{{ nowme.cert }}</code> <span class="dim">(SHA-256 of the certificate)</span></dd>
+  <dt>source</dt><dd><a href="https://github.com/giacomozucco/nowme-client">github.com/giacomozucco/nowme-client</a></dd>
+  <dt>release</dt><dd><a href="https://github.com/giacomozucco/nowme-client/releases/tag/{{ nowme.tag }}">release notes</a></dd>
+</dl>
+
+<p class="dim">It is an early build. You need an account on a Matrix homeserver. For push notifications install a UnifiedPush distributor such as ntfy.</p>

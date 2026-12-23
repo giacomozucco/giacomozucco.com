@@ -1,1 +1,1 @@
-{"m.homeserver": {"base_url": "https://gz-vm.tail37de5f.ts.net"}}
+{"m.homeserver": {"base_url": "https://gz-vm.tail37de5f.ts.net"}, "chat.nowme.push": {"gateway": "https://gz-vm.tail37de5f.ts.net:8443/_matrix/push/v1/notify", "ntfy": "https://gz-vm.tail37de5f.ts.net:8443"}}

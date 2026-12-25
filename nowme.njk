@@ -5,7 +5,7 @@ description: NowMe, my Matrix client for Android. Download the APK.
 permalink: /nowme/
 ---
 <h1><span class="dim">&gt;</span> nowme</h1>
-<p class="lead">NowMe is the Matrix client I use every day: a fork of SchildiChat Next, with UnifiedPush notifications that never touch Google, one search box for chats and messages across all my accounts, voice messages that play right in the app, a separate archive, quick reactions and a marker showing which network each chat comes from.</p>
+<p class="lead">NowMe is the Matrix client I use every day: a fork of SchildiChat Revenge, with UnifiedPush notifications that never touch Google, one search box for chats and messages across all my accounts, voice messages that play right in the app, a separate archive, quick reactions and a marker showing which network each chat comes from.</p>
 
 <p><a href="https://github.com/giacomozucco/nowme-client/releases/download/{{ nowme.tag }}/{{ nowme.file }}"><strong>Download {{ nowme.file }}</strong></a> <span class="dim">(Android, arm64, {{ nowme.size }})</span></p>
 
@@ -16,5 +16,12 @@ permalink: /nowme/
   <dt>source</dt><dd><a href="https://github.com/giacomozucco/nowme-client">github.com/giacomozucco/nowme-client</a></dd>
   <dt>release</dt><dd><a href="https://github.com/giacomozucco/nowme-client/releases/tag/{{ nowme.tag }}">release notes</a></dd>
 </dl>
+
+<h2><span class="dim">#</span> what's new in {{ nowme.version }}</h2>
+<ul>
+  <li>Archived chats stay silent: no notifications, and they no longer show up in search results.</li>
+  <li>Audio stops when you leave the chat it is playing in.</li>
+  <li>No backups: the app is left out of Google backups and of transfers to a new phone, so sessions, keys and history stay on the device.</li>
+</ul>
 
 <p class="dim">It is an early build. You need an account on a Matrix homeserver. For push notifications install a UnifiedPush distributor such as ntfy.</p>

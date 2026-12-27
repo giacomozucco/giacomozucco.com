@@ -1,8 +1,8 @@
 {
-  "tag": "nowme-26.12.27",
-  "file": "nowme-26.12.27-arm64.apk",
-  "version": "26.12.27",
+  "tag": "nowme-26.12.27b",
+  "file": "nowme-26.12.27b-arm64.apk",
+  "version": "26.12.27b",
   "size": "117 MB",
-  "sha256": "420b06e27934ba55adf5c5e5b14dea1423430282852897d3c7815d63c8216f76",
+  "sha256": "63efab8e5d34f232735ba1be828167dc28a3d79a0784cc12a20b848b3c9781a6",
   "cert": "0e06b04db8f8d28acef024d652885e791008c1ece3a6b9728d64e88937acae5b"
 }

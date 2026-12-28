@@ -1,17 +1,19 @@
 ---
 layout: base.njk
 title: NowMe
-description: NowMe, my Matrix client for Android. Download the APK.
+description: NowMe, my Matrix client for Android and Linux. Download the APK or the Linux build.
 permalink: /nowme/
 ---
 <h1><span class="dim">&gt;</span> nowme</h1>
 <p class="lead">NowMe is the Matrix client I use every day: a fork of SchildiChat Revenge, with UnifiedPush notifications that never touch Google, one search box for chats and messages across all my accounts, voice messages that play right in the app, a separate archive, quick reactions and a marker showing which network each chat comes from.</p>
 
 <p><a href="https://github.com/giacomozucco/nowme-client/releases/download/{{ nowme.tag }}/{{ nowme.file }}"><strong>Download {{ nowme.file }}</strong></a> <span class="dim">(Android, arm64, {{ nowme.size }})</span></p>
+{% if nowme.linux_file %}<p><a href="https://github.com/giacomozucco/nowme-client/releases/download/{{ nowme.tag }}/{{ nowme.linux_file }}"><strong>Download {{ nowme.linux_file }}</strong></a> <span class="dim">(Linux desktop, x86_64, {{ nowme.linux_size }}, Java included: <code>tar --zstd -xf {{ nowme.linux_file }}</code> then run <code>nowme/bin/nowme</code>)</span></p>{% endif %}
 
 <dl class="contacts">
   <dt>version</dt><dd><code>{{ nowme.version }}</code></dd>
-  <dt>sha256</dt><dd><code class="break">{{ nowme.sha256 }}</code></dd>
+  <dt>sha256</dt><dd><code class="break">{{ nowme.sha256 }}</code> <span class="dim">(APK)</span></dd>
+  {% if nowme.linux_sha256 %}<dt>sha256 linux</dt><dd><code class="break">{{ nowme.linux_sha256 }}</code></dd>{% endif %}
   <dt>signing key</dt><dd><code class="break">{{ nowme.cert }}</code> <span class="dim">(SHA-256 of the certificate)</span></dd>
   <dt>source</dt><dd><a href="https://github.com/giacomozucco/nowme-client">github.com/giacomozucco/nowme-client</a></dd>
   <dt>release</dt><dd><a href="https://github.com/giacomozucco/nowme-client/releases/tag/{{ nowme.tag }}">release notes</a></dd>

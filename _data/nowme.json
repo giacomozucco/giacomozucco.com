@@ -1,11 +1,11 @@
 {
-  "tag": "nowme-26.12.28d",
-  "file": "nowme-26.12.28d-arm64.apk",
-  "version": "26.12.28d",
-  "size": "117 MB",
-  "sha256": "ec315ec68d25c867a422491c3cf39726705e91ded84b3b1b0837f21bb604f3a8",
+  "tag": "nowme-26.12.28e",
+  "file": "nowme-26.12.28e-arm64.apk",
+  "version": "26.12.28e",
+  "size": "112 MB",
+  "sha256": "bbb6ef821d3a9f285a64318a787cbac472162495f287424d03af2663c0b1db80",
   "cert": "0e06b04db8f8d28acef024d652885e791008c1ece3a6b9728d64e88937acae5b",
-  "linux_file": "nowme-26.12.28d-linux-x86_64.tar.zst",
-  "linux_size": "172 MB",
-  "linux_sha256": "cfa329678ef2073e7794b39ab6cd3b82888e2f46d0b34e3ff97ea3df3b524349"
+  "linux_file": "nowme-26.12.28e-linux-x86_64.tar.zst",
+  "linux_size": "173 MB",
+  "linux_sha256": "f1b1295130a99e62e92692100bc01037555380d28531d027cc6ec46c8695f714"
 }

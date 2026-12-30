@@ -8,7 +8,7 @@ permalink: /nowme/
 <p class="lead">NowMe is the Matrix client I use every day: a fork of SchildiChat Revenge, with UnifiedPush notifications that never touch Google, one search box for chats and messages across all my accounts, voice messages that play right in the app, a separate archive, quick reactions and a marker showing which network each chat comes from.</p>
 
 <p><a href="https://github.com/giacomozucco/nowme-client/releases/download/{{ nowme.tag }}/{{ nowme.file }}"><strong>Download {{ nowme.file }}</strong></a> <span class="dim">(Android, arm64, {{ nowme.size }})</span></p>
-{% if nowme.linux_file %}<p><a href="https://github.com/giacomozucco/nowme-client/releases/download/{{ nowme.tag }}/{{ nowme.linux_file }}"><strong>Download {{ nowme.linux_file }}</strong></a> <span class="dim">(Linux desktop, x86_64, {{ nowme.linux_size }}, Java included: <code>tar --zstd -xf {{ nowme.linux_file }}</code> then run <code>nowme/bin/nowme</code>)</span></p>{% endif %}
+{% if nowme.linux_file %}<p><a href="https://github.com/giacomozucco/nowme-client/releases/download/{{ nowme.linux_tag or nowme.tag }}/{{ nowme.linux_file }}"><strong>Download {{ nowme.linux_file }}</strong></a> <span class="dim">(Linux desktop, x86_64, {{ nowme.linux_size }}, Java included: <code>tar --zstd -xf {{ nowme.linux_file }}</code> then run <code>nowme/bin/nowme</code>)</span></p>{% endif %}
 
 <dl class="contacts">
   <dt>version</dt><dd><code>{{ nowme.version }}</code></dd>
@@ -21,6 +21,7 @@ permalink: /nowme/
 
 <h2><span class="dim">#</span> what's new in {{ nowme.version }}</h2>
 <ul>
+  <li>Chats open much faster on Android: recent chats stay ready in memory and the most active ones are prepared in the background, so they open at once; if the first unread message is far back, a button takes you there.</li>
   <li>Voice messages on Linux: click the microphone, then Enter or Send to send, Esc or Cancel to discard.</li>
   <li>Voice recording on Android: the panel and level meter keep a fixed size, so the buttons no longer move with the volume; once a recording is locked, a large Send button sits in the bottom-right corner, with a short vibration.</li>
   <li>Long voice messages held down no longer cancel themselves.</li>

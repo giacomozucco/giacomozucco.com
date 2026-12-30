@@ -5,8 +5,7 @@
   "size": "112 MB",
   "sha256": "b7e776eb085b525728a2c018f05a1a63edef445017273bfa01a18682ef63b2e7",
   "cert": "0e06b04db8f8d28acef024d652885e791008c1ece3a6b9728d64e88937acae5b",
-  "linux_file": "nowme-26.12.28e-linux-x86_64.tar.zst",
-  "linux_size": "173 MB",
-  "linux_sha256": "f1b1295130a99e62e92692100bc01037555380d28531d027cc6ec46c8695f714",
-  "linux_tag": "nowme-26.12.28e"
+  "linux_file": "nowme-26.12.30-linux-x86_64.tar.zst",
+  "linux_size": "197 MB",
+  "linux_sha256": "d0eb9a2a49e070175ea788dc6a1c0165bedd76e4aaf5ac3932b428791b769c93"
 }

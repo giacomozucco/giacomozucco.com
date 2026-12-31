@@ -1,11 +1,11 @@
 {
-  "tag": "nowme-26.12.31j",
-  "file": "nowme-26.12.31j-arm64.apk",
-  "version": "26.12.31j",
+  "tag": "nowme-27.01.01b",
+  "file": "nowme-27.01.01b-arm64.apk",
+  "version": "27.01.01b",
   "size": "112 MB",
-  "sha256": "51d4abb84238dfe97638127dec8672d2ecb8ce46b036e132b1eeed74c30d0e60",
+  "sha256": "3d06db78a220d5907ed685883d7600bd44b544b266e0147828cebb31f6198cd1",
   "cert": "0e06b04db8f8d28acef024d652885e791008c1ece3a6b9728d64e88937acae5b",
-  "linux_file": "nowme-26.12.31j-linux-x86_64.tar.zst",
+  "linux_file": "nowme-27.01.01b-linux-x86_64.tar.zst",
   "linux_size": "173 MB",
-  "linux_sha256": "00159cbd7f04f2c9c4613d98c3a026156161dfba729c39564b21bbfdb44e542e"
+  "linux_sha256": "77ee0a57fe20b16f7d2e882e03e86c462a9d29c98b0253ec79079d3231cbc751"
 }
